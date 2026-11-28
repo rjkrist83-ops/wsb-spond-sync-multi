@@ -1,6 +1,6 @@
 {
   "team": "u15",
-  "generated": "2026-11-28T12:07:45.425637+00:00",
+  "generated": "2026-11-28T19:59:27.860809+00:00",
   "events": [
     {
       "id": "B70F2674637D43E6A55E7EAB05B1821C",
@@ -9,6 +9,7 @@
       "location": "Burgersveld 21 Apeldoorn",
       "type": "away",
       "attending": [
+        "August",
         "Bas",
         "Evan de",
         "Hero",
