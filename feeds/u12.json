@@ -1,7 +1,19 @@
 {
   "team": "u12",
-  "generated": "2026-11-30T04:13:21.503091+00:00",
+  "generated": "2026-11-30T15:31:24.691526+00:00",
   "events": [
+    {
+      "id": "712950DC1679419289A1468B9E60335A",
+      "title": "Binnen training pupillen ipv 17 december",
+      "start": "2026-12-03T18:30:00",
+      "location": "Burgersveld 21, Burgersveld 21, Apeldoorn",
+      "type": "away",
+      "attending": [
+        "Niels",
+        "Noah",
+        "Vince"
+      ]
+    },
     {
       "id": "E37BE33A617146A3858DC5DB73D0FE33",
       "title": "Binnen training pupillen",
@@ -12,6 +24,7 @@
         "Aiden",
         "Mees",
         "Niels",
+        "Noah",
         "Suus",
         "Vince"
       ]
