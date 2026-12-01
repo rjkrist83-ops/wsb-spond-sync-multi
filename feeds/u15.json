@@ -1,27 +1,7 @@
 {
   "team": "u15",
-  "generated": "2026-11-30T15:31:27.561160+00:00",
+  "generated": "2026-12-01T06:07:13.991344+00:00",
   "events": [
-    {
-      "id": "B70F2674637D43E6A55E7EAB05B1821C",
-      "title": "Zaaltraining Aspiranten",
-      "start": "2026-11-30T18:30:00",
-      "location": "Burgersveld 21 Apeldoorn",
-      "type": "away",
-      "attending": [
-        "August",
-        "Bas",
-        "Evan de",
-        "Gilano",
-        "Giorgio",
-        "Hero",
-        "Jason",
-        "Liam",
-        "Ryan",
-        "Stijn",
-        "Timme"
-      ]
-    },
     {
       "id": "FFC15D20C9614D31B6898202A3434B98",
       "title": "Zaaltraining Aspiranten",
