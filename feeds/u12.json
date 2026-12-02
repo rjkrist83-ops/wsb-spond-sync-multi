@@ -1,6 +1,6 @@
 {
   "team": "u12",
-  "generated": "2026-12-01T06:07:10.890854+00:00",
+  "generated": "2026-12-02T02:22:22.965404+00:00",
   "events": [
     {
       "id": "712950DC1679419289A1468B9E60335A",
@@ -9,9 +9,11 @@
       "location": "Burgersveld 21, Burgersveld 21, Apeldoorn",
       "type": "away",
       "attending": [
+        "Aiden",
         "Mees",
         "Niels",
         "Noah",
+        "Suus",
         "Vince"
       ]
     },
