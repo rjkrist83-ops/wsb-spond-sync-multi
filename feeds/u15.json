@@ -1,6 +1,6 @@
 {
   "team": "u15",
-  "generated": "2026-12-11T15:48:58.190436+00:00",
+  "generated": "2026-12-12T08:00:09.370809+00:00",
   "events": [
     {
       "id": "3F4C1D0D42FD489182CBDED15911FC4F",
@@ -196,6 +196,16 @@
         "Bas",
         "Jason",
         "Stijn",
+        "Timme"
+      ]
+    },
+    {
+      "id": "0E0ADF83BE5C4FEB80E33740F7EC844E",
+      "title": "Oefenwedstrijd Aspiranten Giants",
+      "start": "2027-03-06T12:00:00",
+      "location": "Honk- en Softbal Vereniging Giants Hengelo, Torenlaan 64, Hengelo",
+      "type": "away",
+      "attending": [
         "Timme"
       ]
     },
