@@ -1,6 +1,6 @@
 {
   "team": "u15",
-  "generated": "2026-12-13T12:08:03.956311+00:00",
+  "generated": "2026-12-14T03:45:35.354797+00:00",
   "events": [
     {
       "id": "3F4C1D0D42FD489182CBDED15911FC4F",
@@ -206,6 +206,7 @@
       "location": "Honk- en Softbal Vereniging Giants Hengelo, Torenlaan 64, Hengelo",
       "type": "away",
       "attending": [
+        "Bas",
         "Timme"
       ]
     },
