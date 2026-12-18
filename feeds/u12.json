@@ -1,17 +1,7 @@
 {
   "team": "u12",
-  "generated": "2026-12-17T21:57:15.135739+00:00",
+  "generated": "2026-12-18T01:16:40.175221+00:00",
   "events": [
-    {
-      "id": "03BACA236CA84909AD55A2B3E8AD2438",
-      "title": "Binnen training pupillen",
-      "start": "2026-12-17T18:30:00",
-      "location": "Burgersveld 21, Burgersveld 21, Apeldoorn",
-      "type": "away",
-      "attending": [
-        "Suus"
-      ]
-    },
     {
       "id": "FB13BB82C21C482EBDD311E0308A30DE",
       "title": "PC training Pupillen",
